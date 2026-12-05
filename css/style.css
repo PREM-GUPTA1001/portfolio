@@ -2628,6 +2628,10 @@ body {
   aspect-ratio: 0.8;
 }
 
+.credential-media--c-score {
+  aspect-ratio: 0.66;
+}
+
 .credential-media--photo img {
   object-fit: contain;
 }
