@@ -15,6 +15,7 @@ A modern, high-performance, accessible, and responsive personal developer portfo
 - **Consistent Identity**: Standardized to **Prem Kumar Gupta** across all sections, headers, metadata, navigation, terminal outputs, and footers.
 - **Direct Coding Profiles Bar**: Direct quick-access cards to:
   - [LeetCode](https://leetcode.com/u/PREM_GUPTA1001/) (100 Days Badge 2026, 50 Days Badge, Top SQL 50)
+  - [TensorTonic](https://www.tensortonic.com/profile/premgupta1001) (AI/ML profile)
   - [GeeksforGeeks](https://www.geeksforgeeks.org/profile/premgupta1001)
   - [Codolio](https://codolio.com/profile/PREM_GUPTA1001)
   - [GitHub](https://github.com/PREM-GUPTA1001/) (2,500+ Contributions)
