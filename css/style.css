@@ -2623,6 +2623,11 @@ body {
   aspect-ratio: 1.48;
 }
 
+.credential-media--rank-card {
+  height: auto;
+  aspect-ratio: 0.8;
+}
+
 .credential-media--photo img {
   object-fit: contain;
 }

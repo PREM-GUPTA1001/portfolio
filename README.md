@@ -39,7 +39,7 @@ A modern, high-performance, accessible, and responsive personal developer portfo
   - Academic Committee Member (Hostel Representative) — Lovely Professional University (BH-3)
   - Community Volunteer — Pentaomnia Private Limited
   - Student Minister — ABVP, CMA Higher Secondary School
-- **Credential Gallery**: Image-led cards for the supplied certifications, coding badges, and awards, with direct credential links.
+- **Credential Gallery**: Image-led cards for the supplied certifications, coding badges, awards, and TensorTonic total-question and C-programming rank cards, with direct credential links.
 - **Education**: B.Tech Computer Engineering at Lovely Professional University (CGPA 8.0), JEE Mains qualification, and CMA School (CBSE).
 - **National Competitive Milestones**:
   - Flipkart GRiD 8.0 Round 2 Qualifier (Top 10% of 1.6 Lakh+ applicants)
