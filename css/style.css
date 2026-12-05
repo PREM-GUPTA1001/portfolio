@@ -2628,18 +2628,6 @@ body {
   aspect-ratio: 0.8;
 }
 
-.credential-media--rank-card .rank-card-image--light {
-  display: none;
-}
-
-[data-theme="light"] .credential-media--rank-card .rank-card-image--dark {
-  display: none;
-}
-
-[data-theme="light"] .credential-media--rank-card .rank-card-image--light {
-  display: block;
-}
-
 .credential-media--photo img {
   object-fit: contain;
 }
