@@ -14,10 +14,10 @@ A modern, high-performance, accessible, and responsive personal developer portfo
 - **100% Factually Verified**: Built strictly with Prem Kumar Gupta's verified credentials, projects, certifications, education, and achievements with zero fabrication.
 - **Consistent Identity**: Standardized to **Prem Kumar Gupta** across all sections, headers, metadata, navigation, terminal outputs, and footers.
 - **Direct Coding Profiles Bar**: Direct quick-access cards to:
-  - [LeetCode](https://leetcode.com/u/PREM_GUPTA8851/) (100 Days Badge 2026, 50 Days Badge, Top SQL 50)
+  - [LeetCode](https://leetcode.com/u/PREM_GUPTA1001/) (100 Days Badge 2026, 50 Days Badge, Top SQL 50)
   - [GeeksforGeeks](https://www.geeksforgeeks.org/profile/premgupthnxn)
-  - [Codolio](https://codolio.com/profile/PREM_GUPTA8851)
-  - [GitHub](https://github.com/PREM-GUPTA8851/) (2,500+ Contributions)
+  - [Codolio](https://codolio.com/profile/PREM_GUPTA1001)
+  - [GitHub](https://github.com/PREM-GUPTA1001/) (2,500+ Contributions)
   - [LinkedIn](https://www.linkedin.com/in/premgupta5k/) (500+ Connections)
   - [Gamma Portfolio](https://prem-kumar-gupta-7pqs4fl.gamma.site/)
 - **Flagship Hero Project**: **GitHub RAG Assistant** with an interactive 8-step pipeline visualizer (`GitHub Repo` → `Document Processing` → `Chunking` → `Vector Embeddings` → `ChromaDB` → `Semantic Retrieval` → `Groq LLM` → `Context-Aware Response`).
